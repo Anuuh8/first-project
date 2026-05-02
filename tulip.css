@@ -1,0 +1,40 @@
+body {
+    border: 10px double rgb(75, 32, 32);
+    border-radius: 15px;
+    padding: 20px;
+}
+.tlp1 {
+        width: 150px;
+        border-radius: 10px;
+        float: right;
+        margin-right: 10px;
+        position: relative;
+        top: 10px;
+        clear: left ;
+      }
+      .tlp2 {
+        width: 105px;
+        border-radius: 10px;
+        float: left;
+        margin-right: 10px;
+        position: relative;
+        top: 0px;
+        clear: right;
+      }
+      .heading {
+        font-weight: bold;
+      }
+      em {
+        color: pink;
+      }
+      .link {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 10px 20px;
+        background-color: pink;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        position: relative;
+        left: 30%;
+      }
